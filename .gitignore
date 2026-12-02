@@ -36,3 +36,5 @@ pingpcap/network/project-1/target
 # already existing elements were commented out
 
 #/target
+.cargo/
+

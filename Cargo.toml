@@ -5,5 +5,5 @@ version = "0.1.0"
 [lib]
 
 [workspace]
-members = ["zero_to_prod", "async_rust"]
+members = ["zero_to_prod", "async_rust", "mini_php_vfs"]
 resolver = "3"
