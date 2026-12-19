@@ -1,3 +1,5 @@
+use std::{fs, path::Path};
+
 use bytes::Bytes;
 
 use serde::{Deserialize, Serialize};
@@ -37,4 +39,7 @@ pub struct Bundle {
     pub payloads: Bytes,
 }
 
-pub fn pack_dir() {}
+pub fn pack_dir(root_dir: &Path, entrypoint: &str) -> anyhow::Result<Vec<u8>> {
+    let root = fs::canonicalize(root_dir)?;
+    Ok(vec![])
+}

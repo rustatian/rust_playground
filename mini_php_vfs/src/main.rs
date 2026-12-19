@@ -1,4 +1,4 @@
 pub mod archive;
 fn main() {
-    println!("Hello, world!");
+    println!("usage: mini-php-vfs pack <app_dir> <out_bin> [entrypoint]");
 }
